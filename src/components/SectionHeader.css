@@ -1,0 +1,22 @@
+.section-header {
+  margin-bottom: 34px;
+}
+
+.section-header span {
+  color: #f27f12;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.section-header h2 {
+  margin: 10px 0 8px;
+  color: #17110d;
+  font-size: 34px;
+  line-height: 1.18;
+}
+
+.section-header p {
+  margin: 0;
+  color: #5f5148;
+  font-size: 17px;
+}

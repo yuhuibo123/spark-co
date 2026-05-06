@@ -1,0 +1,184 @@
+.workspace-page {
+  display: grid;
+  height: calc(100vh - 75px);
+  grid-template-columns: 310px minmax(0, 1fr);
+  background: #fff;
+  overflow: hidden;
+}
+
+.workspace-filebar {
+  border-right: 1px solid #ece7e2;
+  background: #f8f8f6;
+  padding: 22px 14px;
+  overflow-y: auto;
+}
+
+.workspace-brand-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  color: #1f2924;
+  font-size: 18px;
+  margin-bottom: 18px;
+  padding: 0 8px;
+}
+
+.workspace-brand-row span {
+  color: #7a817c;
+  font-size: 15px;
+}
+
+.workspace-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-radius: 14px;
+  background: #fff;
+  margin: 0 4px 28px;
+  padding: 11px 12px;
+}
+
+.workspace-search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #1f2937;
+  font-size: 14px;
+}
+
+.workspace-filebar section {
+  margin-bottom: 30px;
+}
+
+.workspace-filebar h3 {
+  margin: 0 8px 12px;
+  color: #8a8f8b;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.workspace-filebar button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 10px;
+  border-radius: 10px;
+  background: transparent;
+  color: #5f675f;
+  padding: 9px 10px;
+  font-size: 16px;
+  font-weight: 650;
+  text-align: left;
+}
+
+.workspace-filebar button.active,
+.workspace-filebar button:hover {
+  background: #e7ece7;
+  color: #244d3a;
+}
+
+.workspace-document-shell {
+  overflow-y: auto;
+  background: #fff;
+}
+
+.workspace-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-bottom: 1px solid #f0ece8;
+  color: #7a817c;
+  height: 58px;
+  padding: 0 18px;
+  font-size: 14px;
+}
+
+.workspace-breadcrumb b {
+  color: #3f4741;
+}
+
+.workspace-doc-view {
+  width: min(860px, calc(100% - 80px));
+  margin: 70px auto 120px;
+}
+
+.doc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  color: #9b9f9b;
+  margin-bottom: 32px;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.doc-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.markdown-document {
+  color: #242927;
+  font-size: 18px;
+  line-height: 1.85;
+}
+
+.markdown-document h1 {
+  margin: 0 0 58px;
+  color: #202522;
+  font-size: 42px;
+  line-height: 1.15;
+  letter-spacing: 0;
+}
+
+.markdown-document h2 {
+  margin: 42px 0 12px;
+  color: #202522;
+  font-size: 27px;
+  line-height: 1.3;
+}
+
+.markdown-document p {
+  margin: 8px 0;
+}
+
+.markdown-document li {
+  margin-left: 22px;
+}
+
+.workspace-empty {
+  display: grid;
+  min-height: calc(100vh - 180px);
+  place-items: center;
+  align-content: center;
+  color: #758078;
+  text-align: center;
+}
+
+.workspace-empty h2 {
+  margin: 16px 0 8px;
+  color: #303832;
+}
+
+.workspace-empty p {
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .workspace-page {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .workspace-filebar {
+    border-right: 0;
+    border-bottom: 1px solid #ece7e2;
+  }
+
+  .workspace-doc-view {
+    width: calc(100% - 36px);
+    margin-top: 36px;
+  }
+}

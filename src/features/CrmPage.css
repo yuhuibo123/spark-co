@@ -1,0 +1,107 @@
+.crm-page {
+  padding: 38px 32px 56px;
+}
+
+.import-panel {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 26px;
+}
+
+.import-panel > svg {
+  color: #f27f12;
+}
+
+.import-panel h3,
+.import-panel p {
+  margin: 0;
+}
+
+.import-panel p,
+.contact-row p {
+  color: #6f6259;
+}
+
+.import-panel button {
+  margin-left: auto;
+}
+
+.contact-list {
+  margin-top: 34px;
+}
+
+.list-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #efe3da;
+  padding-bottom: 12px;
+}
+
+.list-title svg {
+  color: #f27f12;
+}
+
+.list-title h3 {
+  margin: 0;
+}
+
+.list-title span {
+  margin-left: auto;
+  color: #6f6259;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 14px;
+  padding: 16px;
+}
+
+.contact-avatar {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff4e9;
+  color: #b76414;
+  font-weight: 800;
+}
+
+.contact-row p {
+  margin: 5px 0 0;
+}
+
+.contact-row button {
+  margin-left: auto;
+  border-radius: 9px;
+  background: #fff4e9;
+  color: #f27f12;
+  padding: 9px 13px;
+  font-weight: 800;
+}
+
+.contact-row button.done {
+  background: #dcf8e9;
+  color: #08a85a;
+}
+
+@media (max-width: 860px) {
+  .crm-page {
+    padding: 28px 18px 88px;
+  }
+
+  .import-panel,
+  .contact-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .import-panel button,
+  .contact-row button {
+    margin-left: 0;
+  }
+}
